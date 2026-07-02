@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MCN Protocol | Ignacio Díaz Floriano</title>
+<meta name="description" content="Scientific congress landing page for The MCN Protocol with poster, contacts, products, and bibliography." />
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+<style>
+:root,[data-theme="light"]{--bg:#f3f0ea;--surface:#faf8f4;--surface2:#f6f3ee;--surface3:#ede8e0;--divider:#d7d1c8;--text:#222018;--muted:#6a675f;--accent:#204f3c;--accent2:#3d7158;--accent-soft:#dbe7df;--shadow:0 16px 40px rgba(35,30,22,.08);--shadow-soft:0 8px 18px rgba(35,30,22,.05);--radius:20px}
+[data-theme="dark"]{--bg:#161512;--surface:#1e1c19;--surface2:#252320;--surface3:#2d2a27;--divider:#393531;--text:#dfdcd5;--muted:#9f9a92;--accent:#7fb197;--accent2:#9cc8af;--accent-soft:#24352d;--shadow:0 18px 42px rgba(0,0,0,.34);--shadow-soft:0 8px 18px rgba(0,0,0,.22)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Satoshi',system-ui,sans-serif;background:radial-gradient(circle at top right, rgba(61,113,88,.08), transparent 24%),linear-gradient(180deg,var(--bg),color-mix(in srgb,var(--bg) 88%, black 12%));color:var(--text);line-height:1.6}a{color:inherit}.skip{position:absolute;left:-999px;top:0}.skip:focus{left:1rem;top:1rem;z-index:20;background:var(--surface);padding:.75rem 1rem;border-radius:999px;border:1px solid var(--divider)}header,main,footer{width:min(1160px,calc(100% - 2rem));margin:0 auto}header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0 .8rem;position:sticky;top:0;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 82%, transparent);z-index:10}.brand{display:flex;align-items:center;gap:1rem}.mark{width:48px;height:48px;border-radius:16px;background:linear-gradient(145deg,var(--accent),var(--accent2));box-shadow:var(--shadow-soft);display:grid;place-items:center;color:white;font-weight:900;letter-spacing:.04em}.brand h1{font-size:1rem;margin:0;font-weight:800}.brand p{margin:0;color:var(--muted);font-size:.92rem}button{font:inherit;border:0;background:var(--surface);color:var(--text);border:1px solid var(--divider);padding:.8rem 1rem;border-radius:999px;cursor:pointer;box-shadow:var(--shadow-soft)}main{padding:1rem 0 3rem}.hero{position:relative;background:linear-gradient(135deg,color-mix(in srgb,var(--surface) 94%, var(--accent-soft) 6%),var(--surface));border:1px solid var(--divider);border-radius:30px;padding:clamp(1.35rem,4vw,3rem);box-shadow:var(--shadow);overflow:hidden}.hero:before{content:'';position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,var(--accent-soft),transparent 70%);opacity:.8}.hero-grid{display:grid;gap:1.6rem;position:relative;z-index:1}.eyebrow{display:inline-flex;gap:.5rem;align-items:center;color:var(--accent);font-weight:800;font-size:.82rem;text-transform:uppercase;letter-spacing:.14em;padding:.4rem .7rem;border-radius:999px;background:color-mix(in srgb,var(--accent-soft) 70%, var(--surface) 30%);width:max-content}.title{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.02;margin:.7rem 0 1rem;max-width:12ch;letter-spacing:-.04em}.lead{font-size:1.08rem;color:var(--muted);max-width:66ch;margin:0}.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.9rem 1.15rem;border-radius:999px;text-decoration:none;font-weight:800;transition:transform .18s ease,box-shadow .18s ease}.btn:hover{transform:translateY(-1px)}.btn.primary{background:var(--accent);color:white;box-shadow:var(--shadow-soft)}.btn.secondary{background:transparent;border:1px solid var(--divider)}.grid{display:grid;gap:1rem;margin-top:1rem}.card{background:color-mix(in srgb,var(--surface) 94%, white 6%);border:1px solid var(--divider);border-radius:24px;padding:1.15rem 1.15rem;box-shadow:var(--shadow-soft)}.card.compact{padding:1rem 1rem;align-self:start}.card h2{font-size:1.15rem;margin:0 0 .85rem;letter-spacing:-.02em}.muted{color:var(--muted)}.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.85rem}.contact{display:flex;flex-direction:column;gap:.25rem;padding:1rem 1rem;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--divider);border-radius:18px;text-decoration:none;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}.contact:hover,.product:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 35%, var(--divider) 65%);box-shadow:var(--shadow-soft)}.contact strong{font-size:1rem}.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.9rem}.product{padding:1.1rem;border-radius:18px;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--divider);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}.product strong{display:block;margin-bottom:.35rem;font-size:1rem}.product a{display:inline-flex;margin-top:.6rem;color:var(--accent);font-weight:800;text-decoration:none}.refs{font-size:.96rem;max-width:84ch}.refs ol{padding-left:1.25rem;margin:.5rem 0 0}.refs li{margin:.65rem 0;padding-bottom:.55rem;border-bottom:1px dashed color-mix(in srgb,var(--divider) 80%, transparent)}.refs li:last-child{border-bottom:0;padding-bottom:0}.refs a{color:var(--accent);font-weight:700}.section-label{font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);margin-bottom:.7rem}.footer-note{padding:1rem 1.2rem;border-radius:18px;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--divider)}footer{padding:0 0 2rem;color:var(--muted);font-size:.92rem}@media(min-width:900px){.hero-grid{grid-template-columns:1.25fr .95fr;align-items:end}.grid.split{grid-template-columns:.9fr 1.1fr}}@media(max-width:699px){header{padding-top:.8rem}.title{max-width:100%}.product,.contact{padding:.95rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+  <div class="brand" aria-label="Ignacio Díaz Floriano, University of Oviedo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Logo_Universidad_de_Oviedo_centrado.jpg" alt="University of Oviedo logo" style="width:48px;height:48px;object-fit:contain;border-radius:12px;background:var(--surface);padding:4px;box-shadow:var(--shadow-soft);" />
+    <div>
+      <h1>Ignacio Díaz Floriano</h1>
+      <p>University of Oviedo · The MCN Protocol</p>
+    </div>
+  </div>
+  <button id="themeToggle" type="button" aria-label="Cambiar tema">Tema</button>
+</header>
+<main id="contenido">
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Congress resources</span>
+        <h2 class="title">The MCN Protocol</h2>
+        <p class="lead">An innovative solution for reducing biological variability in multi-omics organelle studies. This page gathers direct contact options, key products, and the bibliography supporting the poster.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="mailto:diazfignacio@uniovi.es">Contact email</a>
+          <a class="btn secondary" href="https://orcid.org/0009-0000-7429-0002" target="_blank" rel="noopener noreferrer">ORCID</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="section-label">Contact</div>
+        <h2>Quick contact</h2>
+        <div class="contacts" style="grid-template-columns:1fr;">
+          <a class="contact" href="mailto:diazfignacio@uniovi.es"><strong>diazfignacio@uniovi.es</strong><span class="muted">University email</span></a>
+          <a class="contact" href="mailto:uo284534@uniovi.es"><strong>uo284534@uniovi.es</strong><span class="muted">University email</span></a>
+          <a class="contact" href="https://orcid.org/0009-0000-7429-0002" target="_blank" rel="noopener noreferrer"><strong>ORCID 0009-0000-7429-0002</strong><span class="muted">Research identifier</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="grid split" style="margin-top:1rem;">
+    <article class="card compact">
+      <div class="section-label">Resources</div>
+      <div class="products">
+        <div class="product"><strong>Poster PDF</strong><p class="muted">Download the conference poster in PDF format.</p><a href="./poster-epicrops.pdf" download="poster-epicrops.pdf">Download</a></div>
+        <div class="product"><strong>Products</strong><p class="muted">Antibodies against AOX (AS04 054) and H3 (AS10 710),<br>staining reagents DAPI (62248) and Mito Tracker (M46752).</p></div>
+      </div>
+    </article>
+    <article class="card refs">
+      <div class="section-label">References</div>
+      <h2>Bibliography</h2>
+      <ol>
+        <li>Albert Claude, B. (1946). <em>Fractionation of mammalian liver cells by differential centrifugation: I. Problems, methods, and preparation of extract</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2135638/" target="_blank" rel="noopener noreferrer">Journal page</a>.</li>
+        <li>Aronsson, H., &amp; Jarvis, P. (2002). <em>A simple method for isolating import-competent Arabidopsis chloroplasts</em>. <a href="https://doi.org/10.1016/S0014-5793(02)03342-2" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Bhattacharya, O., Ortiz, I., &amp; Walling, L. L. (2020). <em>Optimized, high-yield tomato leaf chloroplast isolation protocol</em>. <a href="https://doi.org/10.1186/S13007-020-00667-5" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Estavillo, G. M. et al. (2011). <em>SAL1-PAP chloroplast retrograde pathway in drought and high light signaling</em>. <a href="https://doi.org/10.1105/TPC.111.091033" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>He, C. et al. (2023). <em>Co-regulation of mitochondrial and chloroplast function</em>. <a href="https://doi.org/10.1016/J.XPLC.2022.100496" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Honda, S. I., Hongladarom, T., &amp; Laties, G. G. (1966). <em>A new isolation medium for plant organelles</em>. <a href="https://doi.org/10.1093/JXB/17.3.460" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Jan, M. et al. (2022). <em>Retrograde and anterograde signaling in the crosstalk between chloroplast and nucleus</em>. <a href="https://doi.org/10.3389/FPLS.2022.980237" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Jung, H. S., &amp; Chory, J. (2010). <em>Signaling between chloroplasts and the nucleus</em>. <a href="https://doi.org/10.1104/PP.109.149070" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Lang, E. G. E. et al. (2011). <em>Simultaneous isolation of pure and intact chloroplasts and mitochondria from moss</em>. <a href="https://doi.org/10.1007/S00299-010-0935-4" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Madrid, G. et al. (2025). <em>Improved nuclei isolation protocol from leaf tissue for single-cell transcriptomics</em>. <a href="https://doi.org/10.1371/JOURNAL.PONE.0302118" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Rödiger, A. et al. (2010). <em>Simultaneous isolation of intact mitochondria and chloroplasts from a single pulping of plant tissue</em>. <a href="https://doi.org/10.1016/J.JPLPH.2009.11.013" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Shapiguzov, A. et al. (2019). <em>Arabidopsis RCD1 coordinates chloroplast and mitochondrial functions</em>. <a href="https://doi.org/10.7554/ELIFE.43284" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Smith, P. K. et al. (1985). <em>Measurement of protein using bicinchoninic acid</em>. <a href="https://doi.org/10.1016/0003-2697(85)90442-7" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Vieira, L. D. N. et al. (2014). <em>An improved protocol for intact chloroplasts and cpDNA isolation in conifers</em>. <a href="https://doi.org/10.1371/JOURNAL.PONE.0084792" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+        <li>Yang, M. C. et al. (2022). <em>Systematic methods for isolating high purity nuclei from ten important plants for omics interrogation</em>. <a href="https://doi.org/10.3390/CELLS11233919/S1" target="_blank" rel="noopener noreferrer">DOI</a>.</li>
+      </ol>
+    </article>
+  </section>
+</main>
+
+<script>
+(function(){const r=document.documentElement,t=document.getElementById('themeToggle');let d=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';r.setAttribute('data-theme',d);t.addEventListener('click',()=>{d=d==='dark'?'light':'dark';r.setAttribute('data-theme',d);t.textContent=d==='dark'?'Claro':'Oscuro';});t.textContent=d==='dark'?'Claro':'Oscuro';})();
+</script>
+</body>
+</html>
